@@ -1,0 +1,57 @@
+{
+  "name": "GGClue Free Browser Game Tools",
+  "homepage": "https://www.ggclue.com/",
+  "llmsTxt": "https://www.ggclue.com/llms.txt",
+  "updatedAt": "2026-12-15",
+  "tools": [
+    {
+      "id": "silver-pines-lock-router",
+      "game": "Silver Pines",
+      "title": "Rusted Locks & Padlocks Router",
+      "url": "https://www.ggclue.com/silver-pines/rusted-locks/",
+      "features": ["lock-type-classifier", "annotated-gameplay-screenshot"]
+    },
+    {
+      "id": "groundwork-dual-joystick-tester",
+      "game": "Groundwork Simulator",
+      "title": "Dual Joystick & Thrustmaster Diagnostic",
+      "url": "https://www.ggclue.com/groundwork-simulator/dual-joystick-thrustmaster-0-2/",
+      "features": ["gamepad-api-live-input", "axis-check"]
+    },
+    {
+      "id": "maid-cafe-drinks-lookup",
+      "game": "Maid Cafe Simulator",
+      "title": "Favorite Drinks Lookup Table",
+      "url": "https://www.ggclue.com/maid-cafe-simulator/favorite-drinks-all-maids/",
+      "features": ["instant-filter", "friendly-stage-bonuses"]
+    },
+    {
+      "id": "alice-nation-ending-2-tracker",
+      "game": "Alice Nation",
+      "title": "Ending 2 (Root of the Dream) 7-Step Tracker",
+      "url": "https://www.ggclue.com/alice-nation/root-of-the-dream-ending-2/",
+      "features": ["localStorage-autosave", "prerequisite-checklist"]
+    },
+    {
+      "id": "sss2037-broken-robots-tracker",
+      "game": "Shipping Store Simulator 2037",
+      "title": "Broken Robots Emergency Maintenance Tracker",
+      "url": "https://www.ggclue.com/shipping-store-simulator-2037/broken-robots-emergency-maintenance/",
+      "features": ["localStorage-autosave", "recovery-steps"]
+    },
+    {
+      "id": "no-asteroids-hangar-repair-tracker",
+      "game": "No Asteroids",
+      "title": "Hangar 99% Repair Checklist & Bug Triage",
+      "url": "https://www.ggclue.com/no-asteroids/hangar-restore-stuck-99-percent/",
+      "features": ["localStorage-autosave", "bug-report-log-copy"]
+    },
+    {
+      "id": "dice-hoarder-black-screen-triage",
+      "game": "Dice Hoarder",
+      "title": "Black Screen Diagnostic Router (UE5 Lumen / GI Fix)",
+      "url": "https://www.ggclue.com/dice-hoarder/pitch-black-screen-global-illumination-setting/",
+      "features": ["symptom-classifier", "steam-support-template"]
+    }
+  ]
+}
